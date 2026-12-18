@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FORGE: Lift. Log. Level up.
 
 Android gym tracker built with Expo (SDK 58), React Native and TypeScript. Local-first: everything is stored on the phone, no account or backend needed, so it works for anyone.
@@ -39,3 +40,7 @@ src/lib/          pure logic: calc (e1RM, PRs, stats), suggest (coach), planData
 tests/run.ts      logic tests: npm test
 ```
 Checks: `npm run typecheck` and `npm test`.
+=======
+# FORGE
+FORGE – A modern gym and fitness management app built with React Native, Expo, and TypeScript. Track members, manage workout plans, monitor fitness progress, and organize your gym operations with a clean, intuitive interface.
+>>>>>>> 2fe9234ac56740ffae28ae6d818d63e3fae73536
