@@ -1,0 +1,1016 @@
+{
+ "v": 1,
+ "kind": "forge-plan",
+ "name": "Hulk Plan v3",
+ "author": "Shashwat",
+ "goal": "Lean mass 66 to 75 kg",
+ "targets": {
+  "kcal": 3275,
+  "protein": 168,
+  "carbs": 415,
+  "fat": 95,
+  "steps": 8000,
+  "water": 3.5,
+  "sleep": 7.5
+ },
+ "cfg": {
+  "gainLo": 0.2,
+  "gainHi": 0.35,
+  "gainMax": 0.5,
+  "kcalStep": 200,
+  "deload": 6
+ },
+ "days": [
+  {
+   "d": 1,
+   "n": "Chest + Triceps",
+   "t": "HEAVY + Abs",
+   "min": 100,
+   "ex": [
+    {
+     "n": "Barbell Bench Press",
+     "m": "chest",
+     "eq": "bb",
+     "s": 5,
+     "lo": 4,
+     "hi": 6,
+     "u": "reps",
+     "w": 2.5,
+     "r": 180,
+     "tc": [
+      "RP"
+     ],
+     "hv": 1,
+     "no": "HEAVY. Last set RP (spotter ke saath)"
+    },
+    {
+     "n": "Incline DB Press (30 deg)",
+     "m": "chest",
+     "eq": "db",
+     "s": 4,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.0,
+     "r": 120,
+     "no": "RIR 0-1. 3s negative"
+    },
+    {
+     "n": "Weighted Chest Dips",
+     "m": "chest",
+     "eq": "bw",
+     "s": 3,
+     "lo": 8,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 120,
+     "no": "Lean forward, go deep"
+    },
+    {
+     "n": "Low-to-High Cable Fly",
+     "m": "chest",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "tc": [
+      "DD"
+     ],
+     "no": "Squeeze 1 sec. Last set DD"
+    },
+    {
+     "n": "Push-up Burnout",
+     "m": "chest",
+     "eq": "bw",
+     "s": 1,
+     "lo": 0,
+     "hi": 0,
+     "u": "reps",
+     "w": 2.5,
+     "r": 0,
+     "no": "Chest pump finisher"
+    },
+    {
+     "n": "Rope Pushdown",
+     "m": "triceps",
+     "eq": "cb",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 0,
+     "g": "6",
+     "no": "Superset with 6B"
+    },
+    {
+     "n": "Overhead Cable Extension",
+     "m": "triceps",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "g": "6",
+     "tc": [
+      "DS"
+     ],
+     "no": "Deep stretch. Last set DS"
+    },
+    {
+     "n": "Cable Crunch",
+     "m": "abs",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Heavy, round the spine"
+    },
+    {
+     "n": "Hanging Leg Raise",
+     "m": "abs",
+     "eq": "bw",
+     "s": 3,
+     "lo": 12,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "No swinging"
+    },
+    {
+     "n": "Neck Flexion + Extension",
+     "m": "neck",
+     "eq": "cb",
+     "s": 2,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 45,
+     "sd": 1,
+     "no": "Light plate/band, slow"
+    },
+    {
+     "n": "Cable Lateral Raise",
+     "m": "shoulders",
+     "eq": "cb",
+     "s": 4,
+     "lo": 12,
+     "hi": 20,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "n": "Back + Biceps",
+   "t": "HEAVY",
+   "min": 105,
+   "ex": [
+    {
+     "n": "Weighted Pull-ups",
+     "m": "back",
+     "eq": "bw",
+     "s": 5,
+     "lo": 5,
+     "hi": 8,
+     "u": "reps",
+     "w": 2.5,
+     "r": 180,
+     "tc": [
+      "RP"
+     ],
+     "hv": 1,
+     "no": "HEAVY. Full hang, chin over bar. Last set RP"
+    },
+    {
+     "n": "Barbell Row",
+     "m": "back",
+     "eq": "bb",
+     "s": 4,
+     "lo": 6,
+     "hi": 8,
+     "u": "reps",
+     "w": 2.5,
+     "r": 150,
+     "hv": 1,
+     "no": "HEAVY. Flat back, pull to lower ribs"
+    },
+    {
+     "n": "T-Bar Row",
+     "m": "back",
+     "eq": "bb",
+     "s": 3,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 120,
+     "no": "Chest up, squeeze 1 sec at top"
+    },
+    {
+     "n": "Wide Lat Pulldown",
+     "m": "back",
+     "eq": "cb",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "tc": [
+      "DS"
+     ],
+     "no": "Pull to upper chest. Last set DS"
+    },
+    {
+     "n": "Straight-Arm Pulldown",
+     "m": "back",
+     "eq": "cb",
+     "s": 2,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "tc": [
+      "DS"
+     ],
+     "no": "Last set DS"
+    },
+    {
+     "n": "Back Extension",
+     "m": "back",
+     "eq": "bw",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Hold a plate when easy"
+    },
+    {
+     "n": "EZ Bar Curl",
+     "m": "biceps",
+     "eq": "bb",
+     "s": 4,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "no": "Strict, no swing"
+    },
+    {
+     "n": "Incline DB Curl",
+     "m": "biceps",
+     "eq": "db",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 90,
+     "no": "Deep stretch. PAUSE at bottom"
+    },
+    {
+     "n": "Bayesian Cable Curl",
+     "m": "biceps",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    },
+    {
+     "n": "Reverse Curl (forearms)",
+     "m": "forearms",
+     "eq": "db",
+     "s": 3,
+     "lo": 12,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 60,
+     "no": "Overhand grip"
+    },
+    {
+     "n": "Neck Flexion + Extension",
+     "m": "neck",
+     "eq": "cb",
+     "s": 2,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 45,
+     "sd": 1,
+     "no": "Light, slow"
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "n": "Shoulders + Legs",
+   "t": "",
+   "min": 110,
+   "ex": [
+    {
+     "n": "Barbell Squat",
+     "m": "quads",
+     "eq": "bb",
+     "s": 5,
+     "lo": 5,
+     "hi": 6,
+     "u": "reps",
+     "bo": 1,
+     "bl": 8,
+     "bh": 10,
+     "w": 2.5,
+     "r": 180,
+     "hv": 1,
+     "no": "HEAVY. Hit depth. Back-off: weight -15%. Safety bars"
+    },
+    {
+     "n": "Leg Press",
+     "m": "quads",
+     "eq": "mc",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 5.0,
+     "r": 150,
+     "tc": [
+      "RP"
+     ],
+     "no": "Deep range. Last set RP"
+    },
+    {
+     "n": "Romanian Deadlift",
+     "m": "hamstrings",
+     "eq": "bb",
+     "s": 4,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 150,
+     "no": "Hamstring stretch, flat back"
+    },
+    {
+     "n": "Leg Extension",
+     "m": "quads",
+     "eq": "mc",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    },
+    {
+     "n": "Lying Leg Curl",
+     "m": "hamstrings",
+     "eq": "mc",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "tc": [
+      "DS"
+     ],
+     "no": "3s negative. Last set DS"
+    },
+    {
+     "n": "Standing Calf Raise",
+     "m": "calves",
+     "eq": "mc",
+     "s": 4,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "no": "PAUSE 2 sec at the stretch"
+    },
+    {
+     "n": "Standing Barbell Overhead Press",
+     "m": "shoulders",
+     "eq": "bb",
+     "s": 4,
+     "lo": 6,
+     "hi": 8,
+     "u": "reps",
+     "w": 2.5,
+     "r": 180,
+     "hv": 1,
+     "no": "HEAVY. Glutes tight, no back lean"
+    },
+    {
+     "n": "Seated DB Shoulder Press",
+     "m": "shoulders",
+     "eq": "db",
+     "s": 3,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.0,
+     "r": 120,
+     "no": "RIR 0-1"
+    },
+    {
+     "n": "Cable Lateral Raise",
+     "m": "shoulders",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 0,
+     "g": "9",
+     "no": "Superset with 9B"
+    },
+    {
+     "n": "DB Lateral Raise",
+     "m": "shoulders",
+     "eq": "db",
+     "s": 3,
+     "lo": 15,
+     "hi": 20,
+     "u": "reps",
+     "w": 2.0,
+     "r": 75,
+     "g": "9",
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    },
+    {
+     "n": "Reverse Pec Deck",
+     "m": "shoulders",
+     "eq": "mc",
+     "s": 3,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Rear delts, slow"
+    }
+   ]
+  },
+  {
+   "d": 4,
+   "n": "Chest + Triceps",
+   "t": "VOLUME + Abs",
+   "min": 95,
+   "ex": [
+    {
+     "n": "Incline Barbell Press",
+     "m": "chest",
+     "eq": "bb",
+     "s": 4,
+     "lo": 6,
+     "hi": 8,
+     "u": "reps",
+     "w": 2.5,
+     "r": 180,
+     "hv": 1,
+     "no": "HEAVY. Upper chest"
+    },
+    {
+     "n": "Flat DB Press",
+     "m": "chest",
+     "eq": "db",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 120,
+     "no": "3s negative"
+    },
+    {
+     "n": "Pec Deck",
+     "m": "chest",
+     "eq": "mc",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    },
+    {
+     "n": "DB Pullover",
+     "m": "chest",
+     "eq": "db",
+     "s": 2,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.0,
+     "r": 75,
+     "no": "Stretch chest + lats"
+    },
+    {
+     "n": "EZ Bar Skullcrusher",
+     "m": "triceps",
+     "eq": "bb",
+     "s": 3,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "no": "Strict"
+    },
+    {
+     "n": "Overhead DB Extension",
+     "m": "triceps",
+     "eq": "db",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 90,
+     "no": "Deep stretch"
+    },
+    {
+     "n": "Single Arm Cable Pushdown",
+     "m": "triceps",
+     "eq": "cb",
+     "s": 2,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "sd": 1,
+     "tc": [
+      "DS"
+     ],
+     "no": "Last set DS"
+    },
+    {
+     "n": "Cable Lateral Raise",
+     "m": "shoulders",
+     "eq": "cb",
+     "s": 3,
+     "lo": 15,
+     "hi": 20,
+     "u": "reps",
+     "w": 2.5,
+     "r": 45,
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    },
+    {
+     "n": "Cable Crunch",
+     "m": "abs",
+     "eq": "cb",
+     "s": 3,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Heavy"
+    },
+    {
+     "n": "Hanging Leg Raise",
+     "m": "abs",
+     "eq": "bw",
+     "s": 3,
+     "lo": 12,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "No swinging"
+    },
+    {
+     "n": "Ab Wheel",
+     "m": "abs",
+     "eq": "bw",
+     "s": 3,
+     "lo": 10,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Stop before lower back sags"
+    }
+   ]
+  },
+  {
+   "d": 5,
+   "n": "Back + Biceps",
+   "t": "VOLUME + Abs + Calves",
+   "min": 100,
+   "ex": [
+    {
+     "n": "Chest-Supported Row",
+     "m": "back",
+     "eq": "mc",
+     "s": 4,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 120,
+     "hv": 1,
+     "no": "HEAVY. No momentum"
+    },
+    {
+     "n": "Close Grip Lat Pulldown",
+     "m": "back",
+     "eq": "cb",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "no": "Pull to upper chest"
+    },
+    {
+     "n": "Single Arm Cable Row",
+     "m": "back",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 75,
+     "sd": 1,
+     "no": "Full stretch, squeeze"
+    },
+    {
+     "n": "Face Pull",
+     "m": "shoulders",
+     "eq": "cb",
+     "s": 4,
+     "lo": 15,
+     "hi": 20,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Rear delts + posture"
+    },
+    {
+     "n": "DB Shrug",
+     "m": "traps",
+     "eq": "db",
+     "s": 3,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.0,
+     "r": 60,
+     "no": "Traps, hold 1 sec"
+    },
+    {
+     "n": "Preacher Curl",
+     "m": "biceps",
+     "eq": "db",
+     "s": 4,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 90,
+     "tc": [
+      "DS"
+     ],
+     "no": "PAUSE at bottom. Last set DS"
+    },
+    {
+     "n": "Cross-Body Hammer Curl",
+     "m": "biceps",
+     "eq": "db",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 75,
+     "no": "Arm thickness"
+    },
+    {
+     "n": "Concentration Curl",
+     "m": "biceps",
+     "eq": "db",
+     "s": 3,
+     "lo": 12,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 60,
+     "sd": 1,
+     "no": "Peak squeeze"
+    },
+    {
+     "n": "Reverse Crunch",
+     "m": "abs",
+     "eq": "cb",
+     "s": 3,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "Slow"
+    },
+    {
+     "n": "Cable Woodchop",
+     "m": "abs",
+     "eq": "cb",
+     "s": 3,
+     "lo": 12,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "sd": 1,
+     "no": "Obliques"
+    },
+    {
+     "n": "Standing Calf Raise",
+     "m": "calves",
+     "eq": "mc",
+     "s": 4,
+     "lo": 15,
+     "hi": 20,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "no": "PAUSE 1 sec at the stretch"
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "n": "Arms + Legs Finisher",
+   "t": "",
+   "min": 100,
+   "ex": [
+    {
+     "n": "Barbell Curl",
+     "m": "biceps",
+     "eq": "bb",
+     "s": 4,
+     "lo": 6,
+     "hi": 8,
+     "u": "reps",
+     "w": 2.5,
+     "r": 0,
+     "g": "A",
+     "hv": 1,
+     "no": "HEAVY. Strict, no swing"
+    },
+    {
+     "n": "Close Grip Bench Press",
+     "m": "triceps",
+     "eq": "bb",
+     "s": 4,
+     "lo": 6,
+     "hi": 8,
+     "u": "reps",
+     "w": 2.5,
+     "r": 120,
+     "g": "A",
+     "hv": 1,
+     "no": "HEAVY. Hands shoulder width"
+    },
+    {
+     "n": "Spider Curl",
+     "m": "biceps",
+     "eq": "db",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.0,
+     "r": 0,
+     "g": "B",
+     "no": "Full stretch"
+    },
+    {
+     "n": "JM Press",
+     "m": "triceps",
+     "eq": "bb",
+     "s": 3,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "g": "B",
+     "no": "Controlled"
+    },
+    {
+     "n": "Cable Curl",
+     "m": "biceps",
+     "eq": "cb",
+     "s": 2,
+     "lo": 12,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.5,
+     "r": 0,
+     "g": "C",
+     "tc": [
+      "DD"
+     ],
+     "no": "Last set DD"
+    },
+    {
+     "n": "Triceps Dips",
+     "m": "triceps",
+     "eq": "bw",
+     "s": 3,
+     "lo": 8,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "g": "C",
+     "no": "Upright torso"
+    },
+    {
+     "n": "Wrist Curl",
+     "m": "forearms",
+     "eq": "db",
+     "s": 2,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.0,
+     "r": 0,
+     "g": "D",
+     "no": "Slow, full range"
+    },
+    {
+     "n": "Reverse Wrist Curl",
+     "m": "forearms",
+     "eq": "db",
+     "s": 2,
+     "lo": 15,
+     "hi": 15,
+     "u": "reps",
+     "w": 2.0,
+     "r": 45,
+     "g": "D",
+     "no": "Light"
+    },
+    {
+     "n": "Farmer's Walk",
+     "m": "forearms",
+     "eq": "db",
+     "s": 3,
+     "lo": 40,
+     "hi": 40,
+     "u": "sec",
+     "w": 0,
+     "r": 75,
+     "no": "Heaviest dumbbells you can hold"
+    },
+    {
+     "n": "Bulgarian Split Squat",
+     "m": "quads",
+     "eq": "bb",
+     "s": 3,
+     "lo": 8,
+     "hi": 10,
+     "u": "reps",
+     "w": 2.5,
+     "r": 120,
+     "sd": 1,
+     "no": "Hold dumbbells. Legs finisher starts here"
+    },
+    {
+     "n": "Seated Leg Curl",
+     "m": "hamstrings",
+     "eq": "mc",
+     "s": 3,
+     "lo": 10,
+     "hi": 12,
+     "u": "reps",
+     "w": 2.5,
+     "r": 90,
+     "tc": [
+      "DS"
+     ],
+     "no": "Last set DS"
+    },
+    {
+     "n": "Seated Calf Raise",
+     "m": "calves",
+     "eq": "mc",
+     "s": 4,
+     "lo": 15,
+     "hi": 20,
+     "u": "reps",
+     "w": 2.5,
+     "r": 60,
+     "tc": [
+      "DD"
+     ],
+     "no": "Full stretch. Last set DD"
+    }
+   ]
+  }
+ ],
+ "meals": [
+  {
+   "t": "4:50 AM",
+   "n": "Pre-workout",
+   "d": "Banana 1 + dates 2 (+ black coffee)",
+   "k": 170,
+   "p": 2
+  },
+  {
+   "t": "7:30 AM",
+   "n": "Post-workout",
+   "d": "Oats 70g (dry) in toned milk 250ml + whey 1 scoop + peanut butter 1 tbsp",
+   "k": 640,
+   "p": 47
+  },
+  {
+   "t": "10:30 AM",
+   "n": "Mid-morning",
+   "d": "Paneer 100g (bhurji/grilled) + roti 2 + salad",
+   "k": 470,
+   "p": 24
+  },
+  {
+   "t": "1:30 PM",
+   "n": "Lunch",
+   "d": "Cooked rice 200g + dal 1.5 bowl + curd 200g + sabzi + ghee 1 tsp",
+   "k": 700,
+   "p": 25
+  },
+  {
+   "t": "4:30 PM",
+   "n": "Evening",
+   "d": "Banana 1 + roasted chana 40g + peanut butter 1 tbsp",
+   "k": 345,
+   "p": 13
+  },
+  {
+   "t": "8:00 PM",
+   "n": "Dinner",
+   "d": "Dry soya chunks 70g + roti 2 + cooked rice 150g + sabzi + salad + oil 1 tsp",
+   "k": 740,
+   "p": 47
+  },
+  {
+   "t": "9:00 PM",
+   "n": "Before sleep",
+   "d": "Toned milk 250ml + almonds 10g",
+   "k": 210,
+   "p": 10
+  }
+ ]
+}

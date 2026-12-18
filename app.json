@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "experiments": {
+      "baseUrl": "/forge"
+    },
+    "name": "Forge",
+    "slug": "forge-gym",
+    "version": "1.0.0",
+    "scheme": "forge",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0B10",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.shashwat.forge"
+    },
+    "android": {
+      "package": "com.shashwat.forge",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B10",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "backgroundColor": "#0B0B10",
+          "imageWidth": 200
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "color": "#FF3D2E"
+        }
+      ]
+    ]
+  }
+}
